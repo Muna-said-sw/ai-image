@@ -1,0 +1,17 @@
+{
+  "test": {
+    "CNN (Deep Learning)": {
+      "Accuracy": 0.9338888888888889,
+      "Precision": 0.9324473975636767,
+      "Recall": 0.9355555555555556,
+      "F1": 0.9339988907376594
+    },
+    "Dense Network (Baseline)": {
+      "Accuracy": 0.7161111111111111,
+      "Precision": 0.7549148099606815,
+      "Recall": 0.64,
+      "F1": 0.6927239927841251
+    }
+  },
+  "epochs_trained": 22
+}

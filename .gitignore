@@ -1,0 +1,8 @@
+tfenv/
+.venv/
+__pycache__/
+*.pyc
+raw_data/
+.ipynb_checkpoints/
+.vscode/
+.DS_Store

@@ -1,0 +1,7 @@
+tensorflow>=2.17
+scikit-learn>=1.5
+pandas>=2.2
+numpy>=1.26
+matplotlib>=3.8
+pillow>=10.0
+streamlit>=1.50
